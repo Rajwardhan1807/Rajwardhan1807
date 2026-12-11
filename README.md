@@ -1,36 +1,28 @@
-<!-- <p align="center">
-  <img src="Stark_Ind.svg" alt="Stark Industries Logo" width="400" style="border-radius: 15px; overflow: hidden;">
-</p> -->
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=rajwardhan1807"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=rajwardhan1807&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=rajwardhan1807&mode=dark&v=2026-11-11" width="100%" alt="Rajwardhan's code pet" />
+</picture></a>
 
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="light.svg">
-  <img alt="Rajwardhan's GitHub Profile Banner" src="dark.svg" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=rajwardhan1807&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=rajwardhan1807&mode=dark&v=2026-11-11" width="100%" alt="About Rajwardhan: Frontend or full-stack engineer" />
 </picture>
 
----
+<a href="https://github.com/Rajwardhan1807/Leetcode"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=rajwardhan1807&i=0&r=Leetcode&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=rajwardhan1807&i=0&r=Leetcode&mode=dark&v=2026-11-11" width="49%" alt="Leetcode: " /></picture></a> <a href="https://github.com/Rajwardhan1807/MachineLearning"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=rajwardhan1807&i=1&r=MachineLearning&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=rajwardhan1807&i=1&r=MachineLearning&mode=dark&v=2026-11-11" width="49%" alt="MachineLearning: " /></picture></a>
+<a href="https://github.com/Rajwardhan1807/Scribblles"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=rajwardhan1807&i=2&r=Scribblles&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=rajwardhan1807&i=2&r=Scribblles&mode=dark&v=2026-11-11" width="49%" alt="Scribblles: " /></picture></a>
 
-###  About Me
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=rajwardhan1807&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=rajwardhan1807&mode=dark&v=2026-11-11" width="100%" alt="Languages: Python, HTML, TypeScript, C, JavaScript, Jupyter Notebook" />
+</picture>
 
--  B.Tech in Computer Science & Engineering at D.Y. Patil School of Engineering (DYPSN)
--  Kolhapur, Maharashtra, India
--  Currently focused on **Cloud & AI**
--  Full Stack Developer | AI Enthusiast | Open Source Contributor
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=rajwardhan1807&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=rajwardhan1807&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-###  Tech Stack
+<a href="https://github.com/rajwardhan1807">GitHub</a>
 
-**Languages:** C, C++, Python, Java, JavaScript, Kotlin  
-**Frontend:** React.js, Tailwind CSS, HTML5, CSS3  
-**Backend:** Node.js, Express.js, Next.js  
-**Databases:** MongoDB, PostgreSQL, Firebase  
-**DevOps & Tools:** Docker, AWS, Git, GitHub, Kubernetes
-
-###  Connect with Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajwardhan1807)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajwardhan-patil18/)
-
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajvardhan1807@gmail.com)
->>>>>>> 3ab9588 (Profile)
+<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=rajwardhan1807">GitSkins</a></sub>
